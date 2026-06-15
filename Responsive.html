@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Krish Portfolio</title>
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #d74e4e;
+}
+.header{
+    background-color: #ff6f00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+.card{
+    width: 250px;
+    background: rgb(205, 107, 107);
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 2px 2px 10px gray;
+}
+.card h2{
+    color: #60d4da;
+}
+@media(max-width:768px){
+
+    .container{
+        flex-direction: column;
+        align-items: center;
+    }
+    .card{
+        width: 90%;
+    }
+}
+</style>
+</head>
+<body>
+<div class="header">
+    <h1>Krish Mendpara</h1>
+    <p>Diploma Computer Engineering Student</p>
+</div>
+<div class="container">
+    <div class="card">
+        <h2>Skills</h2>
+        <p>HTML, C, Java, Python</p>
+    </div>
+    <div class="card">
+        <h2>Projects</h2>
+        <p>Hospital Management System</p>
+        <p>Shopping Mall Management system</p>
+    </div>
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: krishmendpara07@gmail.com</p>
+        <p>Surat, Gujarat</p>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            background-color: #e8f5e9;
+        }
+        h1{
+            text-align: center;
+            color: #2e7d32;
+        }
+        form{
+            width: 450px;
+            margin: 30px auto;
+            padding: 20px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 3px 3px 10px gray;
+        }
+        .textbox,
+        select{
+            width: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            border: 1px solid #2e7d32;
+            border-radius: 5px;
+        }
+        .btn{
+            width: 100%;
+            padding: 10px;
+            background-color: #2e7d32;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .btn:hover{
+            background-color: #1b5e20;
+        }
+        input[type="radio"],
+        input[type="checkbox"]{
+            margin-right: 5px;
+        }
+        label{
+            color: #2e7d32;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+    <label>Name:</label><br>
+    <input type="text" class="textbox" placeholder="Enter Your Name">
+    <br><br>
+    <label>Email:</label><br>
+    <input type="email" class="textbox" placeholder="Enter Your Email">
+    <br><br>
+    <label>Password:</label><br>
+    <input type="password" class="textbox" placeholder="Enter Password">
+    <br><br>
+    <label>Mobile Number:</label><br>
+    <input type="tel" class="textbox" placeholder="Enter Mobile Number">
+    <br><br>
+    <label>Gender:</label><br>
+    <input type="radio" name="gender"> Male
+    <input type="radio" name="gender"> Female
+    <br><br>
+    <label>Course:</label><br>
+    <select>
+        <option>Computer Engineering</option>
+        <option>Information Technology</option>
+        <option>Mechanical Engineering</option>
+    </select>
+    <br><br>
+    <label>Skills:</label><br>
+    <input type="checkbox"> HTML
+    <input type="checkbox"> C
+    <input type="checkbox"> JavaScript
+    <br><br>
+    <label>Date of Birth:</label><br>
+    <input type="date" class="textbox">
+    <br><br>
+    <input type="submit" value="Register" class="btn">
+</form>
+</body>
+</html>

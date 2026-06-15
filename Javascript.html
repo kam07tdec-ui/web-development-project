@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Greeting App</title>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 100px;
+            background-color: #7fcab7;
+        }
+
+        .box{
+            width: 400px;
+            margin: auto;
+            background: rgb(161, 194, 106);
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 2px 2px 10px gray;
+        }
+
+        input{
+            width: 80%;
+            padding: 8px;
+        }
+
+        button{
+            padding: 8px 15px;
+            margin-top: 10px;
+        }
+
+        h2{
+            color: rgb(163, 114, 207);
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="box">
+
+    <h2> Greeting App</h2>
+
+    <input type="text" id="name" placeholder="Enter Your Name">
+
+    <br><br>
+
+    <button onclick="showMessage()">
+        Submit
+    </button>
+
+    <h3 id="result"></h3>
+
+</div>
+
+<script>
+
+function showMessage()
+{
+    let studentName =
+    document.getElementById("name").value;
+
+    document.getElementById("result").innerHTML =
+    "Welcome " + studentName +
+    "! Have a great day.";
+}
+
+</script>
+
+</body>
+</html>

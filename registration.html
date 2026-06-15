@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration Form</title>
+ <style>
+ body{
+font-family: Arial, sans-serif;
+}
+form{
+ width: 400px;
+ margin: auto;
+padding: 20px;
+ border: 1px solid black;
+ }
+ h1{
+text-align: center;
+ }
+.textbox{
+width: 100%;
+}
+select{
+ width: 100%;
+ }
+
+.btn{
+width: 100%;
+ }
+</style>
+</head>
+<body>
+<h1>Student Registration Form</h1>
+<form>
+ Name:<br>
+<input type="text" class="textbox" placeholder="Enter Your Name">
+<br><br>
+Email:<br>
+<input type="email" class="textbox" placeholder="Enter Your Email">
+<br><br>
+Password:<br>
+<input type="password" class="textbox" placeholder="Enter Password">
+<br><br>
+ Mobile Number:<br>
+ <input type="tel" class="textbox" placeholder="Enter Mobile Number">
+ <br><br>
+ Gender:<br>
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<br><br>
+Course:<br>
+<select>
+ <option>Computer Engineering</option>
+ <option>Information Technology</option>
+ <option>Mechanical Engineering</option>
+ </select>
+<br><br>
+ Skills:<br>
+<input type="checkbox"> HTML
+ <input type="checkbox"> C
+ <input type="checkbox"> JavaScript
+<br><br>
+Date of Birth:<br>
+<input type="date" class="textbox">
+<br><br>
+<input type="submit" value="Register" class="btn">
+</form>
+</body>
+</html>
